@@ -1,0 +1,1 @@
+streamlit run "C:\Users\Supratik\OneDrive\Desktop\MULTIPLE_DISEASE_PREDICTOR\Ml.py"
